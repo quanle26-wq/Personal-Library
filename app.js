@@ -17,6 +17,8 @@ const legacyStoreKey = "tu-sach-moc:v1";
 const productName = "Personal Library";
 const libraryUrl = "/api/library";
 const appOrigin = "http://127.0.0.1:8765";
+const projectRepository = "https://github.com/quanle26-wq/Personal-Library";
+const hostedOnGitHub = location.hostname.endsWith(".github.io");
 const emptyRevision = '"new"';
 const serverVersion = "7";
 const bookTransferType = "application/vnd.tusachmoc.file";
@@ -424,6 +426,31 @@ function renderAuth() {
     </div>
   </div>`;
   document.title = `${title} · ${productName}`;
+}
+
+function renderProjectDownload() {
+  appShell.hidden = true;
+  authScreen.hidden = false;
+  authScreen.setAttribute("aria-label", "Tải ứng dụng");
+  $(".skip-link").hidden = true;
+  document.title = productName;
+  authScreen.innerHTML = `<div class="auth-art" aria-hidden="true"></div>
+    <main class="auth-panel">
+      <div class="auth-content">
+        <h1>${productName}</h1>
+        <p class="auth-description">Ứng dụng quản lý tủ sách cá nhân trên Windows. Theo dõi sách bản cứng, bản mềm, từng chương và lịch sử mượn trả.</p>
+        <div class="heading-actions">
+          <a class="button primary" href="${projectRepository}/archive/refs/heads/main.zip">${icon("download")}Tải cho Windows</a>
+          <a class="button" href="${projectRepository}">Xem mã nguồn</a>
+        </div>
+        <ol class="project-download-steps">
+          <li>Giải nén tệp ZIP.</li>
+          <li>Nhấp đúp <code>KhoiDong.cmd</code> để mở ứng dụng.</li>
+          <li>Tạo tài khoản để bắt đầu quản lý tủ sách.</li>
+        </ol>
+        <p class="auth-device">${icon("database")} Tủ sách và tệp đính kèm được lưu trên máy của bạn.</p>
+      </div>
+    </main>`;
 }
 
 function setAuthMode(mode) {
@@ -1399,7 +1426,6 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-window.addEventListener("hashchange", navigate);
 $(".skip-link").addEventListener("click", (event) => {
   event.preventDefault();
   const target = authScreen.hidden ? content : $("#auth-username");
@@ -1408,5 +1434,10 @@ $(".skip-link").addEventListener("click", (event) => {
 });
 $("#import-file").addEventListener("change", importBackup);
 for (const item of $$("[data-icon]")) item.innerHTML = icon(item.dataset.icon);
-navigate();
-startApp();
+if (hostedOnGitHub) {
+  renderProjectDownload();
+} else {
+  window.addEventListener("hashchange", navigate);
+  navigate();
+  startApp();
+}

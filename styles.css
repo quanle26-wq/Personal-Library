@@ -95,6 +95,8 @@ kbd { background: var(--surface); border: 1px solid var(--line); border-radius: 
 #auth-form .button { min-height: 45px; margin-top: 4px; }
 .auth-device { display: flex; align-items: center; gap: 7px; color: var(--muted); margin-top: 20px; font-size: 12px; }
 .auth-device .icon { width: 15px; height: 15px; }
+.project-download-steps { padding-left: 20px; margin: 21px 0 0; }
+.project-download-steps li + li { margin-top: 6px; }
 button:disabled { cursor: wait; opacity: .65; }
 
 main { max-width: 1550px; margin: 0 auto; padding: 27px 33px 45px; outline: none; }

@@ -11,7 +11,7 @@ Dự án Project 1 về quản lý tủ sách cá nhân.
 3. Chọn **Đăng ký** để tạo tài khoản, hoặc **Đăng nhập** bằng tài khoản đã tạo. Dùng nút **Đăng xuất** trên thanh công cụ khi dùng xong.
 4. Giữ cửa sổ máy chủ mở khi sử dụng. Nhấn `Ctrl+C` trong cửa sổ đó để dừng.
 
-Ứng dụng sử dụng Windows PowerShell và trình duyệt hiện đại như Chrome hoặc Edge. Ảnh và mã nguồn được đóng gói cùng dự án nên có thể chạy ngoại tuyến.
+[Trang dự án](https://quanle26-wq.github.io/Personal-Library/) cung cấp liên kết tải bản Windows. Ứng dụng sử dụng Windows PowerShell và trình duyệt hiện đại như Chrome hoặc Edge. Ảnh và mã nguồn được đóng gói cùng dự án nên có thể chạy ngoại tuyến.
 
 Khi mở bằng Live Server của VS Code, trang xem trước sẽ chuyển sang đúng địa chỉ nếu máy chủ Personal Library đang mở. Nếu đã lưu dữ liệu trong bản cũ ở địa chỉ xem trước, dùng nút **Tải bản sao dữ liệu cũ**, sau đó khôi phục tệp trong **Cài đặt** tại địa chỉ chính thức.
 
@@ -61,9 +61,11 @@ Mật khẩu được lưu dưới dạng mã băm PBKDF2-HMAC-SHA256 với salt
 | `auth.ps1` | Đăng ký, xác thực, quản lý phiên và đăng xuất. |
 | `%LOCALAPPDATA%\TuSachMoc` | Hồ sơ tài khoản và các tệp tủ sách trên máy. |
 
-## Lịch sử dự án
+## Tài liệu và giao diện
 
-Xem [ghi chép tiến độ](docs/TIEN_DO_DU_AN.md) và [ảnh chụp các phiên bản trước](screenshots/README.md).
+- [Tiến độ bản hiện tại](docs/TIEN_DO_DU_AN.md)
+- [Checklist kiểm thử](docs/CHECKLIST_KIEM_THU.md)
+- [Ảnh giao diện trên máy tính và điện thoại](screenshots/README.md)
 
 ## Nguồn minh họa
 

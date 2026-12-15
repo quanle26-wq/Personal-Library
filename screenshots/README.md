@@ -1,2 +1,6 @@
-Thư mục dành cho ảnh chụp giao diện sau khi mở dự án bằng Live Server.
-Công cụ xem trước trình duyệt tự động bị giới hạn nên cần xác minh lại responsive trên máy của bạn.
+# Giao diện Personal Library
+
+Ảnh chụp từ bản Windows đang chạy với tủ sách mẫu.
+
+- [Tổng quan trên máy tính](personal-library-desktop.png)
+- [Tổng quan trên điện thoại](personal-library-mobile.png)
