@@ -6,3 +6,11 @@ dist/
 .env
 .env.*
 !.env.example
+
+# Local library data
+/data/
+/tep-sach/
+/bia-sach/
+/tai-khoan.json
+/tu-sach*.json
+~$*.docx
