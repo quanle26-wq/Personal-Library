@@ -1,5 +1,5 @@
 # Personal Library
-
+Sinh viên: Lê Hoàng Quân - MSSV: 202416322
 Dự án Project 1 về quản lý tủ sách cá nhân.
 
 Ứng dụng web tiếng Việt để quản lý một tủ sách cá nhân, theo dõi tiến độ đọc và ghi nhận việc cho bạn bè mượn sách.
