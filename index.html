@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' http://127.0.0.1:8765; style-src 'self' 'unsafe-inline'; img-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Tổng quan · Personal Library</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Đến nội dung chính</a>
+  <section id="auth-screen" class="auth-screen" aria-label="Tài khoản" hidden></section>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Thanh điều hướng">
+      <a class="brand" href="#tong-quan">
+        <span class="brand-mark" data-icon="brand"></span>
+        <span><strong>Personal Library</strong><small>THƯ VIỆN CÁ NHÂN</small></span>
+      </a>
+      <nav class="navigation" aria-label="Điều hướng chính">
+        <div class="nav-label">THƯ VIỆN</div>
+        <a href="#tong-quan" data-page="tong-quan"><span data-icon="dashboard"></span>Tổng quan</a>
+        <a href="#tu-sach" data-page="tu-sach"><span data-icon="books"></span>Tủ sách</a>
+        <a href="#muon-tra" data-page="muon-tra"><span data-icon="loan"></span>Mượn trả</a>
+        <a href="#thong-ke" data-page="thong-ke"><span data-icon="chart"></span>Thống kê</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <nav class="navigation" aria-label="Quản lý dữ liệu">
+          <a href="#cai-dat" data-page="cai-dat"><span data-icon="settings"></span>Cài đặt</a>
+        </nav>
+        <div class="storage-badge">
+          <span class="storage-icon" data-icon="database"></span>
+          <span><strong>Dữ liệu cục bộ</strong><small>Lưu vào tệp trên máy</small></span>
+        </div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <div class="breadcrumb"><span data-icon="home"></span><span class="breadcrumb-separator" data-icon="chevronRight"></span><strong id="current-page">Tổng quan</strong></div>
+          <div class="topbar-actions">
+            <label class="global-search" hidden>
+              <span data-icon="search"></span>
+              <input id="global-search" type="search" placeholder="Tìm sách, tác giả..." aria-label="Tìm tên sách, tác giả hoặc thể loại" autocomplete="off">
+              <kbd>Ctrl K</kbd>
+            </label>
+            <div id="account-menu" class="account-menu" hidden>
+              <span id="account-name" class="account-name"></span>
+              <button type="button" class="button sign-out" data-action="sign-out">Đăng xuất</button>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main id="content" tabindex="-1">
+        <noscript>Bật JavaScript trong trình duyệt để sử dụng Personal Library.</noscript>
+      </main>
+    </div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <input id="import-file" type="file" accept=".json,application/json" hidden>
+</body>
+</html>
